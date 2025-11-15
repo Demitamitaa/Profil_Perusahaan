@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perusahaan</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script>
+        // Mendapatkan status login dari LocalStorage
+        const isLoggedIn = localStorage.getItem('isLoggedIn');
+        
+        // Jika status TIDAK ADA atau TIDAK SAMA DENGAN 'true'
+        if (isLoggedIn !== 'true') {
+            // Mengalihkan pengguna ke halaman login.html
+            // window.location.replace() mencegah pengguna menekan tombol 'Back'
+            window.location.replace('login.html');
+        }
+    </script>
+    </head>
+  <body>
+    <nav>
+      <div class="layar-dalam">
+                <div class="logo">
+          <a href=""
+            ><img
+              src="img/Ellipse 15.png"
+              class="putih"
+          /></a>
+          <a href=""
+            ><img
+              src="img/Ellipse 15.png"
+              class="hitam"
+          /></a>
+        </div>
+        <div class="menu">
+          <a href="#" class="tombol-menu">
+            <span class="garis"></span>
+            <span class="garis"></span>
+            <span class="garis"></span>
+          </a>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#aboutus">About</a></li>
+              <li><a href="#team">Team</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#team">Team</a></li>
+              <li><a href="#visi">Visi</a></li>
+              <li><a href="#contact">Contact</a></li>
+                          
+                          <li id="login-item"><a href="login.html" class="tombol-aksi">Login</a></li> 
+
+                    <li id="logout-item" style="display: none;"><a href="index.html" class="tombol-aksi logout">Logout</a></li>
+            </ul>
+        </div>
+      </div>
+    </nav>
+      </div>
+    </nav>
+    <div class="layar-penuh">
+      <header id="home">
+        <div class="overlay"></div>
+        <a href="URL_TUJUAN_LINK_ANDA">
+  <img 
+    src="https://i.pinimg.com/736x/22/c2/c5/22c2c520f3dfead37f645e9d9974fb3c.jpg" 
+    alt="Deskripsi Gambar Latar Belakang" 
+    class="header-background-image"
+  />
+</a>
+        <div class="intro">
+          <h3>Kantor Demita</h3>
+          <p>
+            Anda harus melihat kegagalan sebagai awal dan pertengahan, tetapi
+            jangan pernah menganggapnya sebagai akhir.
+          </p>
+          <p>
+            <a href="" class="tombol">MORE INFO</a>
+          </p>
+        </div>
+      </header>
+      <main>
+        <section id="aboutus">
+          <div class="layar-dalam">
+            <h3>Karyawan Terbaik Tahun ini</h3>
+            <p class="ringkasan">
+              Perusahaan adalah suatu unit badan usaha yang melakukan kegiatan
+              produksi guna menghasilkan barang atau jasa dengan tujuan untuk
+              mendapatkan keuntungan. Unsur-unsur yang terdapat dalam suatu
+              perusahaan antara lain meliputi adanya badan usaha, bersifat
+              tetap, dan berorientasi mengejar keuntungan. Perusahaan dapat
+              dibedakan jenisnya berdasarkan status kepemilikan, lapangan kerja,
+              dan bentuk hukumnya.
+            </p>
+            <div class="konten-isi">
+              <p></p>
+            </div>
+          </div>
+        </section>
+        <section class="abuabu" id="support">
+          <div class="layar-dalam support">
+            <div>
+              <img
+                src="https://i.pinimg.com/1200x/c7/37/17/c737170dad358e109135831cae59a11c.jpg"
+              />
+              <h6>Ripa Yanti</h6>
+              <p>Karyawan terbaik tahun ini dalam pembuatan konten di kantor</p>
+            </div>
+            <div>
+              <img
+                src="https://i.pinimg.com/736x/85/e4/10/85e4107b407e10abb757666627055d17.jpg"
+              />
+              <h6>Nur Rahma</h6>
+              <p>Karyawan terbaik tahun ini dalam Marketing</p>
+            </div>
+            <div>
+              <img
+                src="https://i.pinimg.com/736x/ef/34/31/ef3431cf94d2a3e84ed38fc1958321c8.jpg"
+              />
+              <h6>Rafia a</h6>
+              <p>Karyawan terbaik tahun ini dalam Promosi</p>
+            </div>
+          </div>
+        </section>
+        <section id="gallery">
+          <div>
+            <img
+              src="https://i.pinimg.com/736x/8e/37/06/8e37060d2f931db5bcaf06bb26252519.jpg"
+            />
+          </div>
+          <div>
+            <img
+              src="https://i.pinimg.com/736x/8a/f9/0e/8af90e8d3c145b47abd05d673a24320c.jpg"
+            />
+          </div>
+          <div>
+            <img
+              src="https://i.pinimg.com/736x/b2/d5/db/b2d5db3b677faa320bacfee66be22920.jpg"
+            />
+          </div>
+          <div>
+            <img
+              src="https://i.pinimg.com/736x/1f/1b/b1/1f1bb1a735ab946349cb32eb3b647c3b.jpg"
+            />
+          </div>
+          <div>
+            <img
+              src="https://i.pinimg.com/1200x/cc/27/8c/cc278c2257f2f2c44fbed61e7b3d4d7f.jpg"
+            />
+          </div>
+          <div>
+            <img
+              src="https://i.pinimg.com/736x/c7/70/09/c7700949dc3f66fe74680c52e826eb4d.jpg"
+            />
+          </div>
+          <div>
+            <img
+              src="https://i.pinimg.com/736x/8b/b3/7f/8bb37ffa1a160aaec5e20824ff809fbe.jpg"
+            />
+          </div>
+          <div>
+            <img
+              src="https://i.pinimg.com/736x/0e/55/8d/0e558d1c684e2eae2e4f058286a5b326.jpg"
+            />
+          </div>
+        </section>
+        <section class="quote">
+          <div class="layar-dalam">
+            <p></p>
+          </div>
+        </section>
+        <section id="team">
+          <div class="layar-dalam">
+            <h3>Team Terbaik Tahun ini</h3>
+            <p class="ringkasan">
+              "Tak ada seorangpun yang mencapai kesuksesannya tanpa melalui
+              kerja keras."
+            </p>
+            <div class="tim">
+              <div>
+                <img
+                  src="https://i.pinimg.com/736x/7e/f1/82/7ef18249e3046ef52ac1050f3c89360a.jpg"
+                />
+                <h6>Team</h6>
+                <span>Marketing</span>
+              </div>
+              <div>
+                <img
+                  src="https://i.pinimg.com/736x/db/a4/eb/dba4eb43f447171c4314fca300d6ca3a.jpg"
+                />
+                <h6>Team Konten</h6>
+                <span>Konten</span>
+              </div>
+              <div>
+                <img
+                  src="https://i.pinimg.com/1200x/47/4a/bf/474abf0786b0fa2b109aca4db25deb1c.jpg"
+                />
+                <h6></h6>
+                <span>Promosi</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="abuabu" id="visi">
+          <div class="layar-dalam">
+            <h3>Visi & Misi</h3>
+            <p class="ringkasan">
+              Visi berisikan cita-cita, nilai, dan masa depan dari sebuah
+              perusahaan. Sedangkan misi adalah cara Anda mewujudkan visi
+              perusahaan atau rencana perusahaan untuk mewujudkan visi yang
+              sudah ditentukan.
+            </p>
+            <div class="visi">
+              <div class="area">
+                <div
+                  class="gambar"
+                  style="background-image: url('asset/blog1.jpg')"
+                ></div>
+                <div class="text">
+                  <article>
+                    <h4><a href="#">Visi</a></h4>
+                    <p>
+                      Menjadi perusahaan teknologi terdepan di Asia Tenggara
+                      yang menciptakan solusi digital inovatif untuk memajukan
+                      kehidupan masyarakat.
+                    </p>
+                  </article>
+                </div>
+              </div>
+              <div class="area">
+                <div
+                  class="gambar"
+                  style="background-image: url('asset/blog2.jpg')"
+                ></div>
+                <div class="text">
+                  <article>
+                    <h4><a href="#">Misi</a></h4>
+                    <p>
+                      Mengembangkan produk digital yang berkualitas, efisien,
+                      dan mudah digunakan. Memberdayakan talenta lokal di bidang
+                      teknologi dan inovasi. Membangun kemitraan strategis
+                      dengan berbagai sektor untuk memperluas dampak positif
+                      teknologi. Menjaga kepuasan pelanggan dengan layanan yang
+                      cepat, aman, dan terpercaya.
+                    </p>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer id="contact">
+        <div class="layar-dalam">
+          <div>
+            <h5>Info</h5>
+            PT Demita adalah perusahaan teknologi yang berfokus pada
+            pengembangan solusi digital inovatif untuk mendukung transformasi
+            bisnis di Indonesia. Berdiri sejak tahun 2020, kami menyediakan
+            layanan pengembangan website, aplikasi mobile, sistem informasi, dan
+            konsultasi digital bagi berbagai sektor industri.
+          </div>
+          <div>
+            <h5>Contact</h5>
+            Jl. KH.Ahmad Razak Lorong 11. Telepon: (021) 555-1234 Email:
+            demitaaa@gmail.com
+          </div>
+          <div>
+            <h5>Help</h5>
+            Hubungi Kami Masih butuh bantuan? 📩 Email:
+            support@majudigital.co.id 📞 Telepon: (021) 555-1234
+          </div>
+          <div>
+            <h5>Sitemap</h5>
+            Selamat datang di halaman Peta Situs (Sitemap) PT Maju Digital
+            Indonesia. Halaman ini membantu Anda menelusuri seluruh bagian dari
+            website kami dengan mudah. Silakan pilih tautan di bawah ini untuk
+            mengakses halaman yang Anda butuhkan.
+          </div>
+        </div>
+        <div class="layar-dalam">
+          <div class="copyright">&copy; 2025 Profil Perusahaan</div>
+        </div>
+      </footer>
+    </div>
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.min.js"
+      integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
+      crossorigin="anonymous"
+    ></script>
+    <script src="javascript.js"></script>
+  </body>
+</html>
